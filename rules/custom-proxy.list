@@ -23,3 +23,5 @@ DOMAIN-SUFFIX,6dofreviews.com
 DOMAIN-SUFFIX,bassbuzz.com
 DOMAIN-SUFFIX,guitarbuzz.com
 DOMAIN-SUFFIX,vimeo.com
+# Roblox: DNS mihomo не возвращает IP для превью и аватаров на tr.rbxcdn.com.
+DOMAIN-SUFFIX,rbxcdn.com
